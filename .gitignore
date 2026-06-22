@@ -1,0 +1,38 @@
+# ── Node.js ───────────────────────────────
+node_modules/
+npm-debug.log*
+.npm
+
+# ── Vite / React build ────────────────────
+dist/
+build/
+
+# ── Variáveis de ambiente ─────────────────
+.env
+.env.local
+.env.*.local
+
+# ── dbt ───────────────────────────────────
+dbt/compras_rj/target/
+dbt/compras_rj/dbt_packages/
+dbt/compras_rj/logs/
+
+# ── Airflow ───────────────────────────────
+airflow/logs/
+airflow/plugins/
+
+# ── Docker volumes (gerados localmente) ───
+data/raw/
+
+# ── Python ───────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── Sistema ───────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

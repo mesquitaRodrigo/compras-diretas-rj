@@ -1,0 +1,21 @@
+name: 'compras_rj'
+version: '1.0.0'
+config-version: 2
+
+profile: 'compras_rj'
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths:  ["tests"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  compras_rj:
+    staging:
+      +materialized: view       # staging sempre como view (leve, sem custo de storage)
+      +schema: staging
+    marts:
+      +materialized: table      # marts como tabela física (performance de consulta)
+      +schema: marts

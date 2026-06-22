@@ -1,0 +1,34 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: public
+    description: "Tabela raw carregada diretamente do CSV pelo Airflow"
+    tables:
+      - name: compras_diretas
+        description: "Compras Diretas do Governo do Estado do RJ via SIGA"
+        columns:
+          - name: id_processo
+            description: "Identificador numérico do processo de compra"
+          - name: processo
+            description: "Código textual do processo"
+          - name: unidade
+            description: "Órgão ou entidade que realizou a compra"
+          - name: fornecedor_vencedor
+            description: "Nome do fornecedor contratado"
+          - name: cnpj_cpf
+            description: "CNPJ ou CPF do fornecedor"
+          - name: afastamento
+            description: "Modalidade de dispensa ou inexigibilidade"
+          - name: regime
+            description: "Lei de licitação aplicável"
+          - name: valor_do_processo_r
+            description: "Valor total do processo em formato string BR"
+          - name: vl_unitário_r
+            description: "Valor unitário do item em formato string BR"
+          - name: ped
+            description: "Indica se há pedido vinculado (Sim/Não)"
+          - name: temporalidade
+            description: "Prazo em meses (0 = compra pontual)"
+          - name: data_de_aprovação
+            description: "Data de aprovação do processo (DD/MM/YYYY)"
